@@ -1,0 +1,13 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <uses-permission android:name="android.permission.USE_BIOMETRIC"/>
+ <uses-permission android:name="android.permission.USE_FINGERPRINT"/>
+ <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
+ <uses-feature android:name="android.hardware.camera" android:required="false"/>
+ <queries><intent><action android:name="android.speech.RecognitionService"/></intent><intent><action android:name="android.media.action.IMAGE_CAPTURE"/></intent><intent><action android:name="android.speech.action.RECOGNIZE_SPEECH"/></intent></queries>
+ <application android:theme="@style/AppTheme" android:label="ميزانية بيتي" android:icon="@drawable/ic_home" android:allowBackup="false" android:supportsRtl="true" android:usesCleartextTraffic="false">
+  <provider android:name="androidx.core.content.FileProvider" android:authorities="${applicationId}.receipts" android:exported="false" android:grantUriPermissions="true"><meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/receipt_paths"/></provider>
+  <activity android:name=".MainActivity" android:exported="true" android:configChanges="orientation|screenSize|screenLayout|keyboardHidden" android:windowSoftInputMode="adjustResize" android:resizeableActivity="true">
+   <intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+  </activity>
+ </application>
+</manifest>

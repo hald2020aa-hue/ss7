@@ -1,0 +1,13 @@
+PASS empty
+PASS payday
+PASS salary
+PASS debt
+PASS saving
+PASS family
+PASS money
+PASS date validation
+PASS archive
+PASS duplicate salary
+PASS projection
+PASS voice
+12 tests passed
